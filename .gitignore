@@ -224,3 +224,4 @@ __marimo__/
 
 # PyCharm
 .idea/
+.DS_Store
