@@ -1,0 +1,501 @@
+﻿cell_id,region,city,technology,installation_date,equipment_type,vendor,latitude,longitude,timezone,source
+1,Московская область,Химки,5G,2023-10-01,gNodeB,Nokia,55.89,37.44,Europe/Moscow,practicum_id
+2,Московская область,Балашиха,4G,2019-08-09,eNodeB,Nokia,55.8,37.94,Europe/Moscow,practicum_id
+3,Московская область,Подольск,5G,2020-05-08,gNodeB,Huawei,55.43,37.55,Europe/Moscow,practicum_id
+4,Московская область,Подольск,4G,2014-01-18,eNodeB,Nokia,55.43,37.55,Europe/Moscow,practicum_id
+5,Московская область,Химки,4G,2016-05-30,eNodeB,Huawei,55.89,37.44,Europe/Moscow,practicum_id
+6,Московская область,Химки,4G,2019-01-18,eNodeB,ZTE,55.89,37.44,Europe/Moscow,synthetic
+7,Московская область,Химки,4G,2018-07-12,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+8,Московская область,Балашиха,4G,2018-01-31,eNodeB,Huawei,55.8,37.94,Europe/Moscow,synthetic
+9,Московская область,Химки,4G,2022-06-22,eNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+10,Московская область,Балашиха,4G,2018-02-21,eNodeB,Huawei,55.8,37.94,Europe/Moscow,synthetic
+11,Московская область,Балашиха,4G,2020-07-06,eNodeB,ZTE,55.8,37.94,Europe/Moscow,synthetic
+12,Московская область,Химки,4G,2019-12-22,eNodeB,Ericsson,55.89,37.44,Europe/Moscow,synthetic
+13,Московская область,Подольск,5G,2021-04-09,gNodeB,ZTE,55.43,37.55,Europe/Moscow,synthetic
+14,Московская область,Балашиха,4G,2023-08-08,eNodeB,Nokia,55.8,37.94,Europe/Moscow,synthetic
+15,Московская область,Химки,4G,2018-11-30,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+16,Московская область,Химки,4G,2016-09-24,eNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+17,Московская область,Химки,4G,2019-12-15,eNodeB,ZTE,55.89,37.44,Europe/Moscow,synthetic
+18,Московская область,Химки,4G,2018-08-09,eNodeB,Ericsson,55.89,37.44,Europe/Moscow,synthetic
+19,Московская область,Химки,4G,2019-11-30,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+20,Московская область,Подольск,4G,2016-10-31,eNodeB,Nokia,55.43,37.55,Europe/Moscow,synthetic
+21,Московская область,Химки,4G,2018-11-14,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+22,Московская область,Химки,4G,2015-09-27,eNodeB,ZTE,55.89,37.44,Europe/Moscow,synthetic
+23,Московская область,Балашиха,5G,2022-04-23,gNodeB,Huawei,55.8,37.94,Europe/Moscow,synthetic
+24,Московская область,Химки,4G,2021-08-07,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+25,Московская область,Подольск,4G,2024-01-20,eNodeB,Ericsson,55.43,37.55,Europe/Moscow,synthetic
+26,Московская область,Балашиха,4G,2015-06-04,eNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+27,Московская область,Химки,4G,2024-09-16,eNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+28,Московская область,Химки,4G,2024-06-05,eNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+29,Московская область,Подольск,4G,2015-01-11,eNodeB,Ericsson,55.43,37.55,Europe/Moscow,synthetic
+30,Московская область,Балашиха,4G,2020-10-05,eNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+31,Московская область,Подольск,4G,2022-08-23,eNodeB,Ericsson,55.43,37.55,Europe/Moscow,synthetic
+32,Московская область,Химки,4G,2018-05-30,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+33,Московская область,Подольск,4G,2024-09-08,eNodeB,Nokia,55.43,37.55,Europe/Moscow,synthetic
+34,Московская область,Балашиха,4G,2015-09-09,eNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+35,Московская область,Химки,4G,2023-03-30,eNodeB,Ericsson,55.89,37.44,Europe/Moscow,synthetic
+36,Московская область,Химки,5G,2024-09-30,gNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+37,Московская область,Балашиха,4G,2020-08-14,eNodeB,Nokia,55.8,37.94,Europe/Moscow,synthetic
+38,Московская область,Химки,4G,2024-02-16,eNodeB,Ericsson,55.89,37.44,Europe/Moscow,synthetic
+39,Московская область,Химки,4G,2017-04-15,eNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+40,Московская область,Балашиха,4G,2019-04-02,eNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+41,Московская область,Химки,5G,2020-09-27,gNodeB,Ericsson,55.89,37.44,Europe/Moscow,synthetic
+42,Московская область,Химки,4G,2015-01-18,eNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+43,Московская область,Химки,4G,2017-11-10,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+44,Московская область,Химки,4G,2020-06-27,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+45,Московская область,Подольск,4G,2020-01-07,eNodeB,Nokia,55.43,37.55,Europe/Moscow,synthetic
+46,Московская область,Балашиха,5G,2022-12-08,gNodeB,Nokia,55.8,37.94,Europe/Moscow,synthetic
+47,Московская область,Химки,4G,2020-10-13,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+48,Московская область,Подольск,5G,2021-03-25,gNodeB,Ericsson,55.43,37.55,Europe/Moscow,synthetic
+49,Московская область,Подольск,4G,2017-10-08,eNodeB,ZTE,55.43,37.55,Europe/Moscow,synthetic
+50,Московская область,Химки,4G,2016-03-02,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+51,Московская область,Балашиха,5G,2022-08-25,gNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+52,Московская область,Химки,5G,2022-08-19,gNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+53,Московская область,Подольск,4G,2024-07-31,eNodeB,Ericsson,55.43,37.55,Europe/Moscow,synthetic
+54,Московская область,Балашиха,4G,2022-11-22,eNodeB,Nokia,55.8,37.94,Europe/Moscow,synthetic
+55,Московская область,Балашиха,5G,2022-10-17,gNodeB,Nokia,55.8,37.94,Europe/Moscow,synthetic
+56,Московская область,Химки,4G,2015-05-31,eNodeB,ZTE,55.89,37.44,Europe/Moscow,synthetic
+57,Московская область,Подольск,4G,2023-05-10,eNodeB,ZTE,55.43,37.55,Europe/Moscow,synthetic
+58,Московская область,Химки,4G,2022-01-25,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+59,Московская область,Химки,4G,2016-12-15,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+60,Московская область,Химки,4G,2016-09-15,eNodeB,ZTE,55.89,37.44,Europe/Moscow,synthetic
+61,Московская область,Балашиха,4G,2019-09-18,eNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+62,Московская область,Химки,4G,2018-03-23,eNodeB,ZTE,55.89,37.44,Europe/Moscow,synthetic
+63,Московская область,Подольск,4G,2014-06-17,eNodeB,Ericsson,55.43,37.55,Europe/Moscow,synthetic
+64,Московская область,Балашиха,4G,2014-08-13,eNodeB,Huawei,55.8,37.94,Europe/Moscow,synthetic
+65,Московская область,Химки,4G,2023-07-22,eNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+66,Московская область,Химки,4G,2023-01-16,eNodeB,ZTE,55.89,37.44,Europe/Moscow,synthetic
+67,Московская область,Химки,4G,2014-11-08,eNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+68,Московская область,Балашиха,4G,2020-03-21,eNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+69,Московская область,Балашиха,5G,2022-06-09,gNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+70,Московская область,Химки,5G,2023-08-28,gNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+71,Московская область,Балашиха,4G,2014-09-25,eNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+72,Московская область,Химки,4G,2023-12-07,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+73,Московская область,Балашиха,4G,2018-10-21,eNodeB,Huawei,55.8,37.94,Europe/Moscow,synthetic
+74,Московская область,Подольск,4G,2021-10-08,eNodeB,ZTE,55.43,37.55,Europe/Moscow,synthetic
+75,Московская область,Балашиха,4G,2018-07-27,eNodeB,ZTE,55.8,37.94,Europe/Moscow,synthetic
+76,Московская область,Балашиха,4G,2021-10-20,eNodeB,Ericsson,55.8,37.94,Europe/Moscow,synthetic
+77,Московская область,Балашиха,4G,2016-08-19,eNodeB,Huawei,55.8,37.94,Europe/Moscow,synthetic
+78,Московская область,Химки,4G,2021-05-09,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+79,Московская область,Химки,4G,2019-08-05,eNodeB,Huawei,55.89,37.44,Europe/Moscow,synthetic
+80,Московская область,Химки,4G,2019-07-10,eNodeB,Ericsson,55.89,37.44,Europe/Moscow,synthetic
+81,Московская область,Химки,4G,2014-11-04,eNodeB,ZTE,55.89,37.44,Europe/Moscow,synthetic
+82,Московская область,Балашиха,4G,2018-12-12,eNodeB,ZTE,55.8,37.94,Europe/Moscow,synthetic
+83,Московская область,Балашиха,4G,2018-09-02,eNodeB,ZTE,55.8,37.94,Europe/Moscow,synthetic
+84,Московская область,Подольск,4G,2022-06-24,eNodeB,Ericsson,55.43,37.55,Europe/Moscow,synthetic
+85,Московская область,Химки,5G,2020-09-20,gNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+86,Московская область,Балашиха,4G,2022-04-14,eNodeB,Nokia,55.8,37.94,Europe/Moscow,synthetic
+87,Московская область,Химки,4G,2024-03-08,eNodeB,Ericsson,55.89,37.44,Europe/Moscow,synthetic
+88,Московская область,Химки,4G,2017-09-02,eNodeB,Nokia,55.89,37.44,Europe/Moscow,synthetic
+89,Московская область,Балашиха,4G,2021-06-04,eNodeB,Huawei,55.8,37.94,Europe/Moscow,synthetic
+90,Московская область,Подольск,4G,2022-04-28,eNodeB,Huawei,55.43,37.55,Europe/Moscow,synthetic
+91,Ленинградская область,Гатчина,4G,2022-11-26,eNodeB,Nokia,59.57,30.13,Europe/Moscow,synthetic
+92,Ленинградская область,Выборг,4G,2021-02-23,eNodeB,Ericsson,60.71,28.75,Europe/Moscow,synthetic
+93,Ленинградская область,Всеволожск,4G,2024-07-30,eNodeB,Nokia,60.02,30.65,Europe/Moscow,synthetic
+94,Ленинградская область,Гатчина,4G,2018-08-02,eNodeB,Nokia,59.57,30.13,Europe/Moscow,synthetic
+95,Ленинградская область,Гатчина,4G,2015-03-07,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+96,Ленинградская область,Выборг,4G,2015-09-11,eNodeB,ZTE,60.71,28.75,Europe/Moscow,synthetic
+97,Ленинградская область,Всеволожск,4G,2023-01-14,eNodeB,Ericsson,60.02,30.65,Europe/Moscow,synthetic
+98,Ленинградская область,Гатчина,4G,2024-09-03,eNodeB,Nokia,59.57,30.13,Europe/Moscow,synthetic
+99,Ленинградская область,Выборг,4G,2021-01-03,eNodeB,Nokia,60.71,28.75,Europe/Moscow,synthetic
+100,Ленинградская область,Всеволожск,4G,2014-01-19,eNodeB,Ericsson,60.02,30.65,Europe/Moscow,synthetic
+101,Ленинградская область,Гатчина,5G,2021-06-28,gNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+102,Ленинградская область,Гатчина,4G,2019-08-04,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+103,Ленинградская область,Гатчина,4G,2024-08-06,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+104,Ленинградская область,Гатчина,4G,2023-08-17,eNodeB,Ericsson,59.57,30.13,Europe/Moscow,synthetic
+105,Ленинградская область,Выборг,4G,2023-06-17,eNodeB,ZTE,60.71,28.75,Europe/Moscow,synthetic
+106,Ленинградская область,Гатчина,4G,2017-07-30,eNodeB,Ericsson,59.57,30.13,Europe/Moscow,synthetic
+107,Ленинградская область,Гатчина,5G,2021-03-17,gNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+108,Ленинградская область,Гатчина,4G,2014-10-25,eNodeB,Ericsson,59.57,30.13,Europe/Moscow,synthetic
+109,Ленинградская область,Гатчина,4G,2021-02-24,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+110,Ленинградская область,Всеволожск,4G,2016-06-10,eNodeB,Huawei,60.02,30.65,Europe/Moscow,synthetic
+111,Ленинградская область,Гатчина,4G,2019-12-12,eNodeB,Nokia,59.57,30.13,Europe/Moscow,synthetic
+112,Ленинградская область,Гатчина,4G,2016-12-05,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+113,Ленинградская область,Гатчина,4G,2018-11-21,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+114,Ленинградская область,Гатчина,4G,2016-08-15,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+115,Ленинградская область,Гатчина,4G,2014-08-10,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+116,Ленинградская область,Гатчина,5G,2024-10-07,gNodeB,Ericsson,59.57,30.13,Europe/Moscow,synthetic
+117,Ленинградская область,Гатчина,4G,2018-01-22,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+118,Ленинградская область,Гатчина,4G,2024-04-01,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+119,Ленинградская область,Выборг,4G,2022-05-23,eNodeB,Nokia,60.71,28.75,Europe/Moscow,synthetic
+120,Ленинградская область,Выборг,4G,2021-03-24,eNodeB,Nokia,60.71,28.75,Europe/Moscow,synthetic
+121,Ленинградская область,Выборг,4G,2014-02-02,eNodeB,ZTE,60.71,28.75,Europe/Moscow,synthetic
+122,Ленинградская область,Выборг,4G,2022-02-20,eNodeB,ZTE,60.71,28.75,Europe/Moscow,synthetic
+123,Ленинградская область,Выборг,4G,2018-04-30,eNodeB,Nokia,60.71,28.75,Europe/Moscow,synthetic
+124,Ленинградская область,Гатчина,5G,2021-11-28,gNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+125,Ленинградская область,Гатчина,4G,2023-12-27,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+126,Ленинградская область,Гатчина,4G,2015-02-14,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+127,Ленинградская область,Гатчина,4G,2016-07-27,eNodeB,Nokia,59.57,30.13,Europe/Moscow,synthetic
+128,Ленинградская область,Выборг,4G,2018-11-18,eNodeB,ZTE,60.71,28.75,Europe/Moscow,synthetic
+129,Ленинградская область,Гатчина,4G,2024-06-21,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+130,Ленинградская область,Выборг,5G,2021-04-25,gNodeB,Nokia,60.71,28.75,Europe/Moscow,synthetic
+131,Ленинградская область,Всеволожск,4G,2019-11-02,eNodeB,Nokia,60.02,30.65,Europe/Moscow,synthetic
+132,Ленинградская область,Гатчина,4G,2022-05-11,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+133,Ленинградская область,Всеволожск,4G,2021-09-12,eNodeB,Ericsson,60.02,30.65,Europe/Moscow,synthetic
+134,Ленинградская область,Гатчина,4G,2020-09-19,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+135,Ленинградская область,Всеволожск,4G,2016-10-20,eNodeB,Nokia,60.02,30.65,Europe/Moscow,synthetic
+136,Ленинградская область,Гатчина,4G,2018-07-26,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+137,Ленинградская область,Гатчина,4G,2019-10-08,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+138,Ленинградская область,Гатчина,4G,2022-07-30,eNodeB,Ericsson,59.57,30.13,Europe/Moscow,synthetic
+139,Ленинградская область,Гатчина,4G,2023-12-06,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+140,Ленинградская область,Гатчина,4G,2021-10-22,eNodeB,Ericsson,59.57,30.13,Europe/Moscow,synthetic
+141,Ленинградская область,Всеволожск,4G,2018-12-09,eNodeB,Nokia,60.02,30.65,Europe/Moscow,synthetic
+142,Ленинградская область,Выборг,4G,2015-04-06,eNodeB,Ericsson,60.71,28.75,Europe/Moscow,synthetic
+143,Ленинградская область,Гатчина,5G,2022-10-01,gNodeB,Ericsson,59.57,30.13,Europe/Moscow,synthetic
+144,Ленинградская область,Гатчина,4G,2023-07-13,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+145,Ленинградская область,Гатчина,5G,2023-05-26,gNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+146,Ленинградская область,Гатчина,4G,2021-06-05,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+147,Ленинградская область,Всеволожск,4G,2018-12-13,eNodeB,Ericsson,60.02,30.65,Europe/Moscow,synthetic
+148,Ленинградская область,Гатчина,4G,2018-09-04,eNodeB,Nokia,59.57,30.13,Europe/Moscow,synthetic
+149,Ленинградская область,Гатчина,4G,2019-11-14,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+150,Ленинградская область,Гатчина,4G,2021-01-08,eNodeB,ZTE,59.57,30.13,Europe/Moscow,synthetic
+151,Ленинградская область,Гатчина,4G,2022-07-13,eNodeB,Ericsson,59.57,30.13,Europe/Moscow,synthetic
+152,Ленинградская область,Гатчина,4G,2019-11-17,eNodeB,Ericsson,59.57,30.13,Europe/Moscow,synthetic
+153,Ленинградская область,Выборг,4G,2015-04-25,eNodeB,Huawei,60.71,28.75,Europe/Moscow,synthetic
+154,Ленинградская область,Выборг,4G,2016-01-21,eNodeB,Nokia,60.71,28.75,Europe/Moscow,synthetic
+155,Ленинградская область,Всеволожск,4G,2023-06-01,eNodeB,ZTE,60.02,30.65,Europe/Moscow,synthetic
+156,Ленинградская область,Выборг,5G,2023-09-04,gNodeB,Nokia,60.71,28.75,Europe/Moscow,synthetic
+157,Ленинградская область,Гатчина,4G,2014-08-31,eNodeB,Nokia,59.57,30.13,Europe/Moscow,synthetic
+158,Ленинградская область,Выборг,4G,2019-06-16,eNodeB,Ericsson,60.71,28.75,Europe/Moscow,synthetic
+159,Ленинградская область,Всеволожск,4G,2016-05-31,eNodeB,ZTE,60.02,30.65,Europe/Moscow,synthetic
+160,Ленинградская область,Выборг,4G,2017-10-14,eNodeB,Ericsson,60.71,28.75,Europe/Moscow,synthetic
+161,Ленинградская область,Всеволожск,4G,2015-02-18,eNodeB,Huawei,60.02,30.65,Europe/Moscow,synthetic
+162,Ленинградская область,Выборг,4G,2014-11-28,eNodeB,Ericsson,60.71,28.75,Europe/Moscow,synthetic
+163,Ленинградская область,Всеволожск,4G,2017-11-10,eNodeB,Huawei,60.02,30.65,Europe/Moscow,synthetic
+164,Ленинградская область,Гатчина,4G,2020-02-08,eNodeB,Huawei,59.57,30.13,Europe/Moscow,synthetic
+165,Ленинградская область,Выборг,4G,2017-04-27,eNodeB,Huawei,60.71,28.75,Europe/Moscow,synthetic
+166,Республика Татарстан,Казань,4G,2018-12-11,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+167,Республика Татарстан,Набережные Челны,4G,2024-10-01,eNodeB,Huawei,55.74,52.41,Europe/Moscow,synthetic
+168,Республика Татарстан,Альметьевск,4G,2019-05-25,eNodeB,Ericsson,54.9,52.3,Europe/Moscow,synthetic
+169,Республика Татарстан,Набережные Челны,4G,2016-07-15,eNodeB,Ericsson,55.74,52.41,Europe/Moscow,synthetic
+170,Республика Татарстан,Казань,4G,2015-09-01,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+171,Республика Татарстан,Казань,4G,2017-03-11,eNodeB,Huawei,55.79,49.12,Europe/Moscow,synthetic
+172,Республика Татарстан,Альметьевск,4G,2018-07-25,eNodeB,Huawei,54.9,52.3,Europe/Moscow,synthetic
+173,Республика Татарстан,Набережные Челны,4G,2015-10-16,eNodeB,ZTE,55.74,52.41,Europe/Moscow,synthetic
+174,Республика Татарстан,Казань,4G,2015-03-23,eNodeB,Huawei,55.79,49.12,Europe/Moscow,synthetic
+175,Республика Татарстан,Казань,4G,2017-01-09,eNodeB,Nokia,55.79,49.12,Europe/Moscow,synthetic
+176,Республика Татарстан,Альметьевск,4G,2014-04-28,eNodeB,Ericsson,54.9,52.3,Europe/Moscow,synthetic
+177,Республика Татарстан,Казань,4G,2018-07-06,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+178,Республика Татарстан,Казань,4G,2020-01-24,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+179,Республика Татарстан,Альметьевск,4G,2019-02-21,eNodeB,ZTE,54.9,52.3,Europe/Moscow,synthetic
+180,Республика Татарстан,Казань,4G,2019-10-30,eNodeB,ZTE,55.79,49.12,Europe/Moscow,synthetic
+181,Республика Татарстан,Набережные Челны,4G,2016-07-09,eNodeB,Ericsson,55.74,52.41,Europe/Moscow,synthetic
+182,Республика Татарстан,Казань,4G,2020-07-28,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+183,Республика Татарстан,Набережные Челны,4G,2024-01-22,eNodeB,Huawei,55.74,52.41,Europe/Moscow,synthetic
+184,Республика Татарстан,Казань,4G,2023-07-01,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+185,Республика Татарстан,Казань,5G,2021-09-01,gNodeB,Nokia,55.79,49.12,Europe/Moscow,synthetic
+186,Республика Татарстан,Казань,4G,2022-03-09,eNodeB,Huawei,55.79,49.12,Europe/Moscow,synthetic
+187,Республика Татарстан,Казань,4G,2016-09-18,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+188,Республика Татарстан,Альметьевск,4G,2019-04-24,eNodeB,ZTE,54.9,52.3,Europe/Moscow,synthetic
+189,Республика Татарстан,Казань,4G,2019-06-11,eNodeB,Huawei,55.79,49.12,Europe/Moscow,synthetic
+190,Республика Татарстан,Казань,4G,2023-07-04,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+191,Республика Татарстан,Набережные Челны,4G,2016-02-08,eNodeB,Nokia,55.74,52.41,Europe/Moscow,synthetic
+192,Республика Татарстан,Набережные Челны,4G,2020-08-22,eNodeB,Huawei,55.74,52.41,Europe/Moscow,synthetic
+193,Республика Татарстан,Казань,4G,2017-07-05,eNodeB,Huawei,55.79,49.12,Europe/Moscow,synthetic
+194,Республика Татарстан,Казань,4G,2014-03-24,eNodeB,Huawei,55.79,49.12,Europe/Moscow,synthetic
+195,Республика Татарстан,Альметьевск,4G,2014-12-27,eNodeB,ZTE,54.9,52.3,Europe/Moscow,synthetic
+196,Республика Татарстан,Набережные Челны,4G,2024-04-06,eNodeB,Huawei,55.74,52.41,Europe/Moscow,synthetic
+197,Республика Татарстан,Набережные Челны,4G,2022-12-25,eNodeB,Huawei,55.74,52.41,Europe/Moscow,synthetic
+198,Республика Татарстан,Альметьевск,4G,2015-09-09,eNodeB,Huawei,54.9,52.3,Europe/Moscow,synthetic
+199,Республика Татарстан,Набережные Челны,4G,2021-10-08,eNodeB,Huawei,55.74,52.41,Europe/Moscow,synthetic
+200,Республика Татарстан,Казань,4G,2019-03-26,eNodeB,Nokia,55.79,49.12,Europe/Moscow,synthetic
+201,Республика Татарстан,Казань,4G,2014-12-24,eNodeB,Huawei,55.79,49.12,Europe/Moscow,synthetic
+202,Республика Татарстан,Казань,4G,2016-07-16,eNodeB,Nokia,55.79,49.12,Europe/Moscow,synthetic
+203,Республика Татарстан,Набережные Челны,4G,2021-07-25,eNodeB,Nokia,55.74,52.41,Europe/Moscow,synthetic
+204,Республика Татарстан,Альметьевск,5G,2022-06-21,gNodeB,ZTE,54.9,52.3,Europe/Moscow,synthetic
+205,Республика Татарстан,Казань,4G,2017-02-01,eNodeB,Huawei,55.79,49.12,Europe/Moscow,synthetic
+206,Республика Татарстан,Казань,4G,2019-11-13,eNodeB,ZTE,55.79,49.12,Europe/Moscow,synthetic
+207,Республика Татарстан,Казань,4G,2019-01-14,eNodeB,Nokia,55.79,49.12,Europe/Moscow,synthetic
+208,Республика Татарстан,Альметьевск,4G,2023-11-12,eNodeB,Huawei,54.9,52.3,Europe/Moscow,synthetic
+209,Республика Татарстан,Казань,4G,2024-12-12,eNodeB,ZTE,55.79,49.12,Europe/Moscow,synthetic
+210,Республика Татарстан,Казань,4G,2017-03-15,eNodeB,ZTE,55.79,49.12,Europe/Moscow,synthetic
+211,Республика Татарстан,Казань,4G,2016-09-25,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+212,Республика Татарстан,Казань,4G,2020-02-16,eNodeB,ZTE,55.79,49.12,Europe/Moscow,synthetic
+213,Республика Татарстан,Казань,4G,2024-08-26,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+214,Республика Татарстан,Казань,4G,2024-01-03,eNodeB,Nokia,55.79,49.12,Europe/Moscow,synthetic
+215,Республика Татарстан,Казань,4G,2014-11-16,eNodeB,ZTE,55.79,49.12,Europe/Moscow,synthetic
+216,Республика Татарстан,Казань,4G,2022-01-28,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+217,Республика Татарстан,Казань,4G,2015-08-20,eNodeB,ZTE,55.79,49.12,Europe/Moscow,synthetic
+218,Республика Татарстан,Казань,4G,2020-01-12,eNodeB,Ericsson,55.79,49.12,Europe/Moscow,synthetic
+219,Республика Татарстан,Казань,4G,2015-03-30,eNodeB,ZTE,55.79,49.12,Europe/Moscow,synthetic
+220,Республика Татарстан,Набережные Челны,4G,2017-04-06,eNodeB,Nokia,55.74,52.41,Europe/Moscow,synthetic
+221,Свердловская область,Екатеринбург,4G,2018-09-16,eNodeB,Huawei,56.84,60.61,Asia/Yekaterinburg,synthetic
+222,Свердловская область,Нижний Тагил,4G,2024-05-02,eNodeB,Ericsson,57.91,59.97,Asia/Yekaterinburg,synthetic
+223,Свердловская область,Каменск-Уральский,4G,2022-06-30,eNodeB,Huawei,56.42,61.93,Asia/Yekaterinburg,synthetic
+224,Свердловская область,Екатеринбург,4G,2021-03-26,eNodeB,ZTE,56.84,60.61,Asia/Yekaterinburg,synthetic
+225,Свердловская область,Екатеринбург,4G,2015-10-05,eNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+226,Свердловская область,Екатеринбург,5G,2022-05-06,gNodeB,Nokia,56.84,60.61,Asia/Yekaterinburg,synthetic
+227,Свердловская область,Екатеринбург,4G,2017-12-16,eNodeB,Huawei,56.84,60.61,Asia/Yekaterinburg,synthetic
+228,Свердловская область,Екатеринбург,4G,2016-12-02,eNodeB,ZTE,56.84,60.61,Asia/Yekaterinburg,synthetic
+229,Свердловская область,Екатеринбург,4G,2021-07-03,eNodeB,Huawei,56.84,60.61,Asia/Yekaterinburg,synthetic
+230,Свердловская область,Екатеринбург,4G,2024-02-14,eNodeB,Huawei,56.84,60.61,Asia/Yekaterinburg,synthetic
+231,Свердловская область,Нижний Тагил,4G,2024-10-26,eNodeB,ZTE,57.91,59.97,Asia/Yekaterinburg,synthetic
+232,Свердловская область,Нижний Тагил,4G,2016-09-06,eNodeB,ZTE,57.91,59.97,Asia/Yekaterinburg,synthetic
+233,Свердловская область,Нижний Тагил,4G,2017-10-08,eNodeB,Huawei,57.91,59.97,Asia/Yekaterinburg,synthetic
+234,Свердловская область,Екатеринбург,4G,2023-09-06,eNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+235,Свердловская область,Каменск-Уральский,4G,2021-02-02,eNodeB,Nokia,56.42,61.93,Asia/Yekaterinburg,synthetic
+236,Свердловская область,Екатеринбург,4G,2021-02-08,eNodeB,ZTE,56.84,60.61,Asia/Yekaterinburg,synthetic
+237,Свердловская область,Екатеринбург,4G,2018-07-18,eNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+238,Свердловская область,Екатеринбург,4G,2014-12-23,eNodeB,Nokia,56.84,60.61,Asia/Yekaterinburg,synthetic
+239,Свердловская область,Нижний Тагил,4G,2021-03-07,eNodeB,Nokia,57.91,59.97,Asia/Yekaterinburg,synthetic
+240,Свердловская область,Екатеринбург,4G,2019-11-16,eNodeB,Nokia,56.84,60.61,Asia/Yekaterinburg,synthetic
+241,Свердловская область,Екатеринбург,4G,2024-06-13,eNodeB,ZTE,56.84,60.61,Asia/Yekaterinburg,synthetic
+242,Свердловская область,Каменск-Уральский,4G,2018-11-21,eNodeB,Nokia,56.42,61.93,Asia/Yekaterinburg,synthetic
+243,Свердловская область,Екатеринбург,4G,2022-07-26,eNodeB,Huawei,56.84,60.61,Asia/Yekaterinburg,synthetic
+244,Свердловская область,Екатеринбург,4G,2021-09-11,eNodeB,ZTE,56.84,60.61,Asia/Yekaterinburg,synthetic
+245,Свердловская область,Каменск-Уральский,4G,2023-06-23,eNodeB,ZTE,56.42,61.93,Asia/Yekaterinburg,synthetic
+246,Свердловская область,Екатеринбург,4G,2019-07-14,eNodeB,ZTE,56.84,60.61,Asia/Yekaterinburg,synthetic
+247,Свердловская область,Екатеринбург,4G,2014-01-14,eNodeB,Huawei,56.84,60.61,Asia/Yekaterinburg,synthetic
+248,Свердловская область,Каменск-Уральский,4G,2018-09-28,eNodeB,Huawei,56.42,61.93,Asia/Yekaterinburg,synthetic
+249,Свердловская область,Каменск-Уральский,4G,2019-01-06,eNodeB,Nokia,56.42,61.93,Asia/Yekaterinburg,synthetic
+250,Свердловская область,Екатеринбург,4G,2016-04-25,eNodeB,Huawei,56.84,60.61,Asia/Yekaterinburg,synthetic
+251,Свердловская область,Нижний Тагил,4G,2024-11-13,eNodeB,ZTE,57.91,59.97,Asia/Yekaterinburg,synthetic
+252,Свердловская область,Екатеринбург,5G,2024-01-10,gNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+253,Свердловская область,Екатеринбург,4G,2024-03-30,eNodeB,Nokia,56.84,60.61,Asia/Yekaterinburg,synthetic
+254,Свердловская область,Екатеринбург,4G,2020-12-01,eNodeB,ZTE,56.84,60.61,Asia/Yekaterinburg,synthetic
+255,Свердловская область,Екатеринбург,4G,2020-11-22,eNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+256,Свердловская область,Нижний Тагил,4G,2017-10-30,eNodeB,Ericsson,57.91,59.97,Asia/Yekaterinburg,synthetic
+257,Свердловская область,Нижний Тагил,4G,2020-04-14,eNodeB,Nokia,57.91,59.97,Asia/Yekaterinburg,synthetic
+258,Свердловская область,Екатеринбург,4G,2018-03-26,eNodeB,Nokia,56.84,60.61,Asia/Yekaterinburg,synthetic
+259,Свердловская область,Екатеринбург,4G,2014-02-10,eNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+260,Свердловская область,Екатеринбург,4G,2020-05-02,eNodeB,Nokia,56.84,60.61,Asia/Yekaterinburg,synthetic
+261,Свердловская область,Каменск-Уральский,4G,2019-07-20,eNodeB,ZTE,56.42,61.93,Asia/Yekaterinburg,synthetic
+262,Свердловская область,Екатеринбург,4G,2014-09-29,eNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+263,Свердловская область,Нижний Тагил,4G,2017-09-20,eNodeB,Huawei,57.91,59.97,Asia/Yekaterinburg,synthetic
+264,Свердловская область,Екатеринбург,5G,2021-10-24,gNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+265,Свердловская область,Екатеринбург,5G,2023-11-05,gNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+266,Свердловская область,Нижний Тагил,4G,2017-08-28,eNodeB,Huawei,57.91,59.97,Asia/Yekaterinburg,synthetic
+267,Свердловская область,Нижний Тагил,4G,2017-05-21,eNodeB,Huawei,57.91,59.97,Asia/Yekaterinburg,synthetic
+268,Свердловская область,Екатеринбург,4G,2014-07-07,eNodeB,Nokia,56.84,60.61,Asia/Yekaterinburg,synthetic
+269,Свердловская область,Нижний Тагил,4G,2014-04-06,eNodeB,Ericsson,57.91,59.97,Asia/Yekaterinburg,synthetic
+270,Свердловская область,Каменск-Уральский,4G,2022-01-01,eNodeB,ZTE,56.42,61.93,Asia/Yekaterinburg,synthetic
+271,Свердловская область,Екатеринбург,4G,2016-03-07,eNodeB,Huawei,56.84,60.61,Asia/Yekaterinburg,synthetic
+272,Свердловская область,Екатеринбург,4G,2019-03-16,eNodeB,Huawei,56.84,60.61,Asia/Yekaterinburg,synthetic
+273,Свердловская область,Екатеринбург,4G,2020-06-05,eNodeB,ZTE,56.84,60.61,Asia/Yekaterinburg,synthetic
+274,Свердловская область,Нижний Тагил,4G,2017-10-13,eNodeB,ZTE,57.91,59.97,Asia/Yekaterinburg,synthetic
+275,Свердловская область,Екатеринбург,4G,2019-04-05,eNodeB,Ericsson,56.84,60.61,Asia/Yekaterinburg,synthetic
+276,Новосибирская область,Новосибирск,5G,2021-12-04,gNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+277,Новосибирская область,Бердск,4G,2015-12-16,eNodeB,Ericsson,54.76,83.1,Asia/Novosibirsk,synthetic
+278,Новосибирская область,Искитим,4G,2020-10-17,eNodeB,ZTE,54.64,83.3,Asia/Novosibirsk,synthetic
+279,Новосибирская область,Новосибирск,4G,2021-02-27,eNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+280,Новосибирская область,Новосибирск,4G,2014-09-05,eNodeB,Ericsson,55.03,82.92,Asia/Novosibirsk,synthetic
+281,Новосибирская область,Новосибирск,4G,2016-01-15,eNodeB,Ericsson,55.03,82.92,Asia/Novosibirsk,synthetic
+282,Новосибирская область,Новосибирск,4G,2023-09-02,eNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+283,Новосибирская область,Новосибирск,4G,2015-06-23,eNodeB,Nokia,55.03,82.92,Asia/Novosibirsk,synthetic
+284,Новосибирская область,Новосибирск,4G,2020-04-26,eNodeB,ZTE,55.03,82.92,Asia/Novosibirsk,synthetic
+285,Новосибирская область,Искитим,5G,2023-09-26,gNodeB,ZTE,54.64,83.3,Asia/Novosibirsk,synthetic
+286,Новосибирская область,Бердск,4G,2019-11-20,eNodeB,Ericsson,54.76,83.1,Asia/Novosibirsk,synthetic
+287,Новосибирская область,Новосибирск,4G,2021-12-02,eNodeB,Nokia,55.03,82.92,Asia/Novosibirsk,synthetic
+288,Новосибирская область,Новосибирск,5G,2021-08-31,gNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+289,Новосибирская область,Новосибирск,4G,2017-04-04,eNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+290,Новосибирская область,Новосибирск,5G,2020-03-07,gNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+291,Новосибирская область,Бердск,5G,2020-05-15,gNodeB,ZTE,54.76,83.1,Asia/Novosibirsk,synthetic
+292,Новосибирская область,Искитим,4G,2014-01-13,eNodeB,ZTE,54.64,83.3,Asia/Novosibirsk,synthetic
+293,Новосибирская область,Искитим,5G,2021-08-22,gNodeB,ZTE,54.64,83.3,Asia/Novosibirsk,synthetic
+294,Новосибирская область,Искитим,4G,2017-02-07,eNodeB,Nokia,54.64,83.3,Asia/Novosibirsk,synthetic
+295,Новосибирская область,Искитим,4G,2018-12-20,eNodeB,Ericsson,54.64,83.3,Asia/Novosibirsk,synthetic
+296,Новосибирская область,Искитим,4G,2018-04-30,eNodeB,Nokia,54.64,83.3,Asia/Novosibirsk,synthetic
+297,Новосибирская область,Новосибирск,4G,2023-01-30,eNodeB,Nokia,55.03,82.92,Asia/Novosibirsk,synthetic
+298,Новосибирская область,Новосибирск,4G,2017-12-23,eNodeB,Ericsson,55.03,82.92,Asia/Novosibirsk,synthetic
+299,Новосибирская область,Новосибирск,4G,2017-12-16,eNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+300,Новосибирская область,Новосибирск,4G,2016-01-04,eNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+301,Новосибирская область,Новосибирск,4G,2014-12-26,eNodeB,ZTE,55.03,82.92,Asia/Novosibirsk,synthetic
+302,Новосибирская область,Бердск,4G,2023-03-07,eNodeB,Ericsson,54.76,83.1,Asia/Novosibirsk,synthetic
+303,Новосибирская область,Бердск,4G,2015-08-13,eNodeB,ZTE,54.76,83.1,Asia/Novosibirsk,synthetic
+304,Новосибирская область,Новосибирск,5G,2021-11-11,gNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+305,Новосибирская область,Новосибирск,4G,2024-07-23,eNodeB,Nokia,55.03,82.92,Asia/Novosibirsk,synthetic
+306,Новосибирская область,Новосибирск,4G,2015-10-23,eNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+307,Новосибирская область,Новосибирск,4G,2023-08-15,eNodeB,Ericsson,55.03,82.92,Asia/Novosibirsk,synthetic
+308,Новосибирская область,Искитим,4G,2018-03-08,eNodeB,Huawei,54.64,83.3,Asia/Novosibirsk,synthetic
+309,Новосибирская область,Новосибирск,4G,2015-09-24,eNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+310,Новосибирская область,Бердск,4G,2014-01-07,eNodeB,ZTE,54.76,83.1,Asia/Novosibirsk,synthetic
+311,Новосибирская область,Новосибирск,4G,2024-01-27,eNodeB,Ericsson,55.03,82.92,Asia/Novosibirsk,synthetic
+312,Новосибирская область,Новосибирск,4G,2014-10-16,eNodeB,Nokia,55.03,82.92,Asia/Novosibirsk,synthetic
+313,Новосибирская область,Новосибирск,4G,2024-09-06,eNodeB,Ericsson,55.03,82.92,Asia/Novosibirsk,synthetic
+314,Новосибирская область,Бердск,4G,2019-10-26,eNodeB,Ericsson,54.76,83.1,Asia/Novosibirsk,synthetic
+315,Новосибирская область,Бердск,4G,2021-04-07,eNodeB,Nokia,54.76,83.1,Asia/Novosibirsk,synthetic
+316,Новосибирская область,Новосибирск,4G,2023-03-28,eNodeB,Huawei,55.03,82.92,Asia/Novosibirsk,synthetic
+317,Новосибирская область,Искитим,4G,2015-07-27,eNodeB,ZTE,54.64,83.3,Asia/Novosibirsk,synthetic
+318,Новосибирская область,Новосибирск,4G,2022-12-27,eNodeB,ZTE,55.03,82.92,Asia/Novosibirsk,synthetic
+319,Новосибирская область,Искитим,4G,2018-01-30,eNodeB,Nokia,54.64,83.3,Asia/Novosibirsk,synthetic
+320,Новосибирская область,Новосибирск,4G,2023-03-26,eNodeB,Ericsson,55.03,82.92,Asia/Novosibirsk,synthetic
+321,Краснодарский край,Краснодар,4G,2020-06-26,eNodeB,Huawei,45.04,38.98,Europe/Moscow,synthetic
+322,Краснодарский край,Сочи,4G,2021-12-23,eNodeB,Nokia,43.59,39.72,Europe/Moscow,synthetic
+323,Краснодарский край,Новороссийск,4G,2017-08-20,eNodeB,ZTE,44.72,37.77,Europe/Moscow,synthetic
+324,Краснодарский край,Новороссийск,5G,2020-12-12,gNodeB,Ericsson,44.72,37.77,Europe/Moscow,synthetic
+325,Краснодарский край,Краснодар,4G,2018-06-07,eNodeB,Nokia,45.04,38.98,Europe/Moscow,synthetic
+326,Краснодарский край,Краснодар,4G,2021-08-30,eNodeB,Ericsson,45.04,38.98,Europe/Moscow,synthetic
+327,Краснодарский край,Краснодар,4G,2019-02-09,eNodeB,Ericsson,45.04,38.98,Europe/Moscow,synthetic
+328,Краснодарский край,Сочи,4G,2016-11-04,eNodeB,Ericsson,43.59,39.72,Europe/Moscow,synthetic
+329,Краснодарский край,Сочи,4G,2023-02-06,eNodeB,Huawei,43.59,39.72,Europe/Moscow,synthetic
+330,Краснодарский край,Сочи,4G,2017-07-29,eNodeB,Huawei,43.59,39.72,Europe/Moscow,synthetic
+331,Краснодарский край,Сочи,4G,2015-06-12,eNodeB,Nokia,43.59,39.72,Europe/Moscow,synthetic
+332,Краснодарский край,Краснодар,4G,2022-01-24,eNodeB,Nokia,45.04,38.98,Europe/Moscow,synthetic
+333,Краснодарский край,Новороссийск,4G,2017-05-10,eNodeB,Nokia,44.72,37.77,Europe/Moscow,synthetic
+334,Краснодарский край,Краснодар,4G,2023-10-06,eNodeB,Huawei,45.04,38.98,Europe/Moscow,synthetic
+335,Краснодарский край,Сочи,4G,2022-11-09,eNodeB,Ericsson,43.59,39.72,Europe/Moscow,synthetic
+336,Краснодарский край,Краснодар,4G,2015-10-15,eNodeB,Huawei,45.04,38.98,Europe/Moscow,synthetic
+337,Краснодарский край,Новороссийск,4G,2024-05-03,eNodeB,ZTE,44.72,37.77,Europe/Moscow,synthetic
+338,Краснодарский край,Краснодар,4G,2022-04-07,eNodeB,ZTE,45.04,38.98,Europe/Moscow,synthetic
+339,Краснодарский край,Краснодар,4G,2024-01-18,eNodeB,Huawei,45.04,38.98,Europe/Moscow,synthetic
+340,Краснодарский край,Краснодар,4G,2015-11-23,eNodeB,Nokia,45.04,38.98,Europe/Moscow,synthetic
+341,Краснодарский край,Краснодар,4G,2023-08-02,eNodeB,Huawei,45.04,38.98,Europe/Moscow,synthetic
+342,Краснодарский край,Краснодар,4G,2022-06-05,eNodeB,Ericsson,45.04,38.98,Europe/Moscow,synthetic
+343,Краснодарский край,Сочи,4G,2017-02-01,eNodeB,Huawei,43.59,39.72,Europe/Moscow,synthetic
+344,Краснодарский край,Краснодар,4G,2017-02-03,eNodeB,Ericsson,45.04,38.98,Europe/Moscow,synthetic
+345,Краснодарский край,Новороссийск,4G,2024-01-23,eNodeB,Nokia,44.72,37.77,Europe/Moscow,synthetic
+346,Краснодарский край,Краснодар,4G,2022-02-27,eNodeB,ZTE,45.04,38.98,Europe/Moscow,synthetic
+347,Краснодарский край,Сочи,4G,2024-07-26,eNodeB,Huawei,43.59,39.72,Europe/Moscow,synthetic
+348,Краснодарский край,Краснодар,4G,2020-01-03,eNodeB,Nokia,45.04,38.98,Europe/Moscow,synthetic
+349,Краснодарский край,Сочи,4G,2022-06-18,eNodeB,Nokia,43.59,39.72,Europe/Moscow,synthetic
+350,Краснодарский край,Краснодар,4G,2020-05-29,eNodeB,ZTE,45.04,38.98,Europe/Moscow,synthetic
+351,Краснодарский край,Краснодар,4G,2022-03-15,eNodeB,Nokia,45.04,38.98,Europe/Moscow,synthetic
+352,Краснодарский край,Новороссийск,4G,2017-05-21,eNodeB,Ericsson,44.72,37.77,Europe/Moscow,synthetic
+353,Краснодарский край,Краснодар,4G,2014-09-15,eNodeB,Nokia,45.04,38.98,Europe/Moscow,synthetic
+354,Краснодарский край,Краснодар,4G,2021-11-24,eNodeB,Ericsson,45.04,38.98,Europe/Moscow,synthetic
+355,Краснодарский край,Сочи,4G,2019-09-19,eNodeB,ZTE,43.59,39.72,Europe/Moscow,synthetic
+356,Краснодарский край,Сочи,5G,2022-03-15,gNodeB,Ericsson,43.59,39.72,Europe/Moscow,synthetic
+357,Краснодарский край,Краснодар,4G,2019-12-28,eNodeB,Nokia,45.04,38.98,Europe/Moscow,synthetic
+358,Краснодарский край,Краснодар,4G,2019-12-07,eNodeB,Huawei,45.04,38.98,Europe/Moscow,synthetic
+359,Краснодарский край,Новороссийск,4G,2021-09-16,eNodeB,Ericsson,44.72,37.77,Europe/Moscow,synthetic
+360,Краснодарский край,Сочи,4G,2024-08-03,eNodeB,ZTE,43.59,39.72,Europe/Moscow,synthetic
+361,Краснодарский край,Новороссийск,4G,2017-12-27,eNodeB,Nokia,44.72,37.77,Europe/Moscow,synthetic
+362,Краснодарский край,Краснодар,5G,2020-11-18,gNodeB,Ericsson,45.04,38.98,Europe/Moscow,synthetic
+363,Краснодарский край,Сочи,4G,2023-04-28,eNodeB,ZTE,43.59,39.72,Europe/Moscow,synthetic
+364,Краснодарский край,Краснодар,4G,2017-08-11,eNodeB,ZTE,45.04,38.98,Europe/Moscow,synthetic
+365,Краснодарский край,Новороссийск,4G,2023-06-04,eNodeB,Ericsson,44.72,37.77,Europe/Moscow,synthetic
+366,Краснодарский край,Краснодар,4G,2021-10-02,eNodeB,Nokia,45.04,38.98,Europe/Moscow,synthetic
+367,Краснодарский край,Сочи,4G,2018-11-15,eNodeB,Ericsson,43.59,39.72,Europe/Moscow,synthetic
+368,Краснодарский край,Краснодар,4G,2022-12-11,eNodeB,Nokia,45.04,38.98,Europe/Moscow,synthetic
+369,Краснодарский край,Краснодар,4G,2022-11-26,eNodeB,Ericsson,45.04,38.98,Europe/Moscow,synthetic
+370,Краснодарский край,Сочи,4G,2018-06-07,eNodeB,Huawei,43.59,39.72,Europe/Moscow,synthetic
+371,Мурманская область,Мурманск,4G,2016-07-31,eNodeB,ZTE,68.97,33.08,Europe/Moscow,synthetic
+372,Мурманская область,Апатиты,4G,2021-09-13,eNodeB,Huawei,67.56,33.4,Europe/Moscow,synthetic
+373,Мурманская область,Североморск,4G,2020-08-27,eNodeB,ZTE,69.07,33.42,Europe/Moscow,synthetic
+374,Мурманская область,Североморск,4G,2015-04-09,eNodeB,Huawei,69.07,33.42,Europe/Moscow,synthetic
+375,Мурманская область,Апатиты,4G,2018-12-16,eNodeB,Ericsson,67.56,33.4,Europe/Moscow,synthetic
+376,Мурманская область,Североморск,4G,2017-02-25,eNodeB,ZTE,69.07,33.42,Europe/Moscow,synthetic
+377,Мурманская область,Апатиты,4G,2024-05-28,eNodeB,Huawei,67.56,33.4,Europe/Moscow,synthetic
+378,Мурманская область,Апатиты,4G,2014-04-17,eNodeB,Huawei,67.56,33.4,Europe/Moscow,synthetic
+379,Мурманская область,Апатиты,4G,2018-05-31,eNodeB,Ericsson,67.56,33.4,Europe/Moscow,synthetic
+380,Мурманская область,Мурманск,4G,2023-08-28,eNodeB,Nokia,68.97,33.08,Europe/Moscow,synthetic
+381,Мурманская область,Мурманск,5G,2021-06-13,gNodeB,ZTE,68.97,33.08,Europe/Moscow,synthetic
+382,Мурманская область,Мурманск,4G,2020-12-17,eNodeB,ZTE,68.97,33.08,Europe/Moscow,synthetic
+383,Мурманская область,Апатиты,5G,2024-09-10,gNodeB,Huawei,67.56,33.4,Europe/Moscow,synthetic
+384,Мурманская область,Мурманск,4G,2020-06-22,eNodeB,Huawei,68.97,33.08,Europe/Moscow,synthetic
+385,Мурманская область,Мурманск,4G,2016-09-29,eNodeB,ZTE,68.97,33.08,Europe/Moscow,synthetic
+386,Мурманская область,Мурманск,4G,2019-03-29,eNodeB,Ericsson,68.97,33.08,Europe/Moscow,synthetic
+387,Мурманская область,Мурманск,4G,2016-06-17,eNodeB,ZTE,68.97,33.08,Europe/Moscow,synthetic
+388,Мурманская область,Мурманск,4G,2018-12-24,eNodeB,Nokia,68.97,33.08,Europe/Moscow,synthetic
+389,Мурманская область,Апатиты,4G,2021-10-27,eNodeB,Huawei,67.56,33.4,Europe/Moscow,synthetic
+390,Мурманская область,Североморск,4G,2020-05-01,eNodeB,ZTE,69.07,33.42,Europe/Moscow,synthetic
+391,Мурманская область,Мурманск,4G,2015-09-18,eNodeB,Huawei,68.97,33.08,Europe/Moscow,synthetic
+392,Мурманская область,Мурманск,4G,2019-07-28,eNodeB,Ericsson,68.97,33.08,Europe/Moscow,synthetic
+393,Мурманская область,Мурманск,4G,2016-09-06,eNodeB,Nokia,68.97,33.08,Europe/Moscow,synthetic
+394,Мурманская область,Апатиты,4G,2017-03-31,eNodeB,Nokia,67.56,33.4,Europe/Moscow,synthetic
+395,Мурманская область,Апатиты,4G,2022-10-06,eNodeB,Nokia,67.56,33.4,Europe/Moscow,synthetic
+396,Приморский край,Владивосток,4G,2016-12-14,eNodeB,Nokia,43.12,131.89,Asia/Vladivostok,synthetic
+397,Приморский край,Уссурийск,4G,2020-02-01,eNodeB,ZTE,43.8,131.95,Asia/Vladivostok,synthetic
+398,Приморский край,Находка,4G,2019-01-02,eNodeB,Nokia,42.82,132.89,Asia/Vladivostok,synthetic
+399,Приморский край,Находка,4G,2014-06-24,eNodeB,ZTE,42.82,132.89,Asia/Vladivostok,synthetic
+400,Приморский край,Находка,4G,2018-08-29,eNodeB,Huawei,42.82,132.89,Asia/Vladivostok,synthetic
+401,Приморский край,Владивосток,4G,2020-01-02,eNodeB,Ericsson,43.12,131.89,Asia/Vladivostok,synthetic
+402,Приморский край,Владивосток,4G,2020-06-18,eNodeB,Nokia,43.12,131.89,Asia/Vladivostok,synthetic
+403,Приморский край,Уссурийск,5G,2021-08-20,gNodeB,Ericsson,43.8,131.95,Asia/Vladivostok,synthetic
+404,Приморский край,Находка,4G,2016-03-20,eNodeB,ZTE,42.82,132.89,Asia/Vladivostok,synthetic
+405,Приморский край,Владивосток,4G,2019-12-05,eNodeB,Nokia,43.12,131.89,Asia/Vladivostok,synthetic
+406,Приморский край,Владивосток,5G,2023-07-29,gNodeB,ZTE,43.12,131.89,Asia/Vladivostok,synthetic
+407,Приморский край,Владивосток,4G,2017-05-27,eNodeB,Ericsson,43.12,131.89,Asia/Vladivostok,synthetic
+408,Приморский край,Владивосток,4G,2018-07-12,eNodeB,Ericsson,43.12,131.89,Asia/Vladivostok,synthetic
+409,Приморский край,Уссурийск,5G,2023-02-16,gNodeB,Huawei,43.8,131.95,Asia/Vladivostok,synthetic
+410,Приморский край,Владивосток,4G,2021-02-19,eNodeB,Huawei,43.12,131.89,Asia/Vladivostok,synthetic
+411,Приморский край,Уссурийск,4G,2024-07-31,eNodeB,ZTE,43.8,131.95,Asia/Vladivostok,synthetic
+412,Приморский край,Уссурийск,4G,2022-05-11,eNodeB,Huawei,43.8,131.95,Asia/Vladivostok,synthetic
+413,Приморский край,Уссурийск,4G,2017-09-17,eNodeB,Huawei,43.8,131.95,Asia/Vladivostok,synthetic
+414,Приморский край,Владивосток,4G,2015-10-15,eNodeB,Huawei,43.12,131.89,Asia/Vladivostok,synthetic
+415,Приморский край,Владивосток,5G,2020-03-21,gNodeB,Huawei,43.12,131.89,Asia/Vladivostok,synthetic
+416,Приморский край,Уссурийск,4G,2014-09-03,eNodeB,ZTE,43.8,131.95,Asia/Vladivostok,synthetic
+417,Приморский край,Уссурийск,4G,2021-09-10,eNodeB,Ericsson,43.8,131.95,Asia/Vladivostok,synthetic
+418,Приморский край,Владивосток,4G,2023-05-24,eNodeB,ZTE,43.12,131.89,Asia/Vladivostok,synthetic
+419,Приморский край,Находка,4G,2024-11-12,eNodeB,Huawei,42.82,132.89,Asia/Vladivostok,synthetic
+420,Приморский край,Владивосток,4G,2015-12-23,eNodeB,Nokia,43.12,131.89,Asia/Vladivostok,synthetic
+421,Приморский край,Находка,4G,2024-02-06,eNodeB,Ericsson,42.82,132.89,Asia/Vladivostok,synthetic
+422,Приморский край,Владивосток,4G,2016-01-08,eNodeB,Ericsson,43.12,131.89,Asia/Vladivostok,synthetic
+423,Приморский край,Владивосток,4G,2024-06-26,eNodeB,ZTE,43.12,131.89,Asia/Vladivostok,synthetic
+424,Приморский край,Владивосток,4G,2024-07-07,eNodeB,ZTE,43.12,131.89,Asia/Vladivostok,synthetic
+425,Приморский край,Владивосток,4G,2019-01-01,eNodeB,ZTE,43.12,131.89,Asia/Vladivostok,synthetic
+426,Приморский край,Владивосток,4G,2020-10-15,eNodeB,Huawei,43.12,131.89,Asia/Vladivostok,synthetic
+427,Приморский край,Владивосток,4G,2019-03-17,eNodeB,Huawei,43.12,131.89,Asia/Vladivostok,synthetic
+428,Приморский край,Владивосток,4G,2024-05-31,eNodeB,Nokia,43.12,131.89,Asia/Vladivostok,synthetic
+429,Приморский край,Уссурийск,4G,2016-10-09,eNodeB,Ericsson,43.8,131.95,Asia/Vladivostok,synthetic
+430,Приморский край,Владивосток,4G,2014-01-26,eNodeB,Nokia,43.12,131.89,Asia/Vladivostok,synthetic
+431,Приморский край,Уссурийск,4G,2022-03-17,eNodeB,Nokia,43.8,131.95,Asia/Vladivostok,synthetic
+432,Приморский край,Уссурийск,4G,2018-03-23,eNodeB,Nokia,43.8,131.95,Asia/Vladivostok,synthetic
+433,Приморский край,Владивосток,4G,2018-01-30,eNodeB,ZTE,43.12,131.89,Asia/Vladivostok,synthetic
+434,Приморский край,Владивосток,4G,2019-02-08,eNodeB,Nokia,43.12,131.89,Asia/Vladivostok,synthetic
+435,Приморский край,Находка,4G,2019-11-02,eNodeB,Huawei,42.82,132.89,Asia/Vladivostok,synthetic
+436,Красноярский край,Красноярск,4G,2016-09-08,eNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+437,Красноярский край,Ачинск,4G,2019-10-12,eNodeB,Huawei,56.27,90.5,Asia/Krasnoyarsk,synthetic
+438,Красноярский край,Канск,4G,2017-10-07,eNodeB,Ericsson,56.2,95.72,Asia/Krasnoyarsk,synthetic
+439,Красноярский край,Ачинск,4G,2024-03-23,eNodeB,Ericsson,56.27,90.5,Asia/Krasnoyarsk,synthetic
+440,Красноярский край,Красноярск,4G,2018-08-10,eNodeB,Nokia,56.02,92.87,Asia/Krasnoyarsk,synthetic
+441,Красноярский край,Красноярск,4G,2022-10-24,eNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+442,Красноярский край,Красноярск,4G,2014-05-10,eNodeB,ZTE,56.02,92.87,Asia/Krasnoyarsk,synthetic
+443,Красноярский край,Ачинск,4G,2021-09-11,eNodeB,ZTE,56.27,90.5,Asia/Krasnoyarsk,synthetic
+444,Красноярский край,Ачинск,4G,2022-04-15,eNodeB,Huawei,56.27,90.5,Asia/Krasnoyarsk,synthetic
+445,Красноярский край,Красноярск,4G,2014-07-24,eNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+446,Красноярский край,Красноярск,5G,2022-04-20,gNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+447,Красноярский край,Красноярск,4G,2018-06-25,eNodeB,Nokia,56.02,92.87,Asia/Krasnoyarsk,synthetic
+448,Красноярский край,Красноярск,4G,2016-03-11,eNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+449,Красноярский край,Красноярск,4G,2024-08-03,eNodeB,ZTE,56.02,92.87,Asia/Krasnoyarsk,synthetic
+450,Красноярский край,Красноярск,4G,2015-02-20,eNodeB,ZTE,56.02,92.87,Asia/Krasnoyarsk,synthetic
+451,Красноярский край,Ачинск,4G,2021-08-12,eNodeB,ZTE,56.27,90.5,Asia/Krasnoyarsk,synthetic
+452,Красноярский край,Красноярск,4G,2015-07-30,eNodeB,Nokia,56.02,92.87,Asia/Krasnoyarsk,synthetic
+453,Красноярский край,Красноярск,4G,2018-11-14,eNodeB,ZTE,56.02,92.87,Asia/Krasnoyarsk,synthetic
+454,Красноярский край,Красноярск,4G,2016-04-23,eNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+455,Красноярский край,Канск,4G,2014-09-08,eNodeB,Ericsson,56.2,95.72,Asia/Krasnoyarsk,synthetic
+456,Красноярский край,Ачинск,4G,2019-02-26,eNodeB,Ericsson,56.27,90.5,Asia/Krasnoyarsk,synthetic
+457,Красноярский край,Красноярск,4G,2014-12-14,eNodeB,ZTE,56.02,92.87,Asia/Krasnoyarsk,synthetic
+458,Красноярский край,Канск,4G,2024-01-28,eNodeB,Nokia,56.2,95.72,Asia/Krasnoyarsk,synthetic
+459,Красноярский край,Красноярск,4G,2024-03-05,eNodeB,ZTE,56.02,92.87,Asia/Krasnoyarsk,synthetic
+460,Красноярский край,Красноярск,4G,2022-10-25,eNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+461,Красноярский край,Канск,5G,2021-08-18,gNodeB,ZTE,56.2,95.72,Asia/Krasnoyarsk,synthetic
+462,Красноярский край,Красноярск,4G,2019-11-03,eNodeB,Ericsson,56.02,92.87,Asia/Krasnoyarsk,synthetic
+463,Красноярский край,Красноярск,4G,2017-03-10,eNodeB,Ericsson,56.02,92.87,Asia/Krasnoyarsk,synthetic
+464,Красноярский край,Красноярск,4G,2024-07-10,eNodeB,ZTE,56.02,92.87,Asia/Krasnoyarsk,synthetic
+465,Красноярский край,Красноярск,4G,2022-11-10,eNodeB,Ericsson,56.02,92.87,Asia/Krasnoyarsk,synthetic
+466,Красноярский край,Ачинск,4G,2022-09-29,eNodeB,Ericsson,56.27,90.5,Asia/Krasnoyarsk,synthetic
+467,Красноярский край,Красноярск,4G,2019-03-05,eNodeB,Nokia,56.02,92.87,Asia/Krasnoyarsk,synthetic
+468,Красноярский край,Красноярск,4G,2021-03-15,eNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+469,Красноярский край,Красноярск,4G,2016-05-21,eNodeB,Ericsson,56.02,92.87,Asia/Krasnoyarsk,synthetic
+470,Красноярский край,Красноярск,4G,2024-10-20,eNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+471,Красноярский край,Красноярск,5G,2023-12-29,gNodeB,Huawei,56.02,92.87,Asia/Krasnoyarsk,synthetic
+472,Красноярский край,Красноярск,4G,2014-05-05,eNodeB,ZTE,56.02,92.87,Asia/Krasnoyarsk,synthetic
+473,Красноярский край,Канск,4G,2020-05-09,eNodeB,Nokia,56.2,95.72,Asia/Krasnoyarsk,synthetic
+474,Красноярский край,Красноярск,4G,2021-05-02,eNodeB,Ericsson,56.02,92.87,Asia/Krasnoyarsk,synthetic
+475,Красноярский край,Красноярск,4G,2018-11-02,eNodeB,Ericsson,56.02,92.87,Asia/Krasnoyarsk,synthetic
+476,Республика Саха (Якутия),Якутск,4G,2024-09-05,eNodeB,Ericsson,62.03,129.73,Asia/Yakutsk,synthetic
+477,Республика Саха (Якутия),Мирный,4G,2015-12-31,eNodeB,ZTE,62.54,113.96,Asia/Yakutsk,synthetic
+478,Республика Саха (Якутия),Нерюнгри,4G,2015-02-25,eNodeB,Nokia,56.66,124.72,Asia/Yakutsk,synthetic
+479,Республика Саха (Якутия),Мирный,4G,2024-12-01,eNodeB,Nokia,62.54,113.96,Asia/Yakutsk,synthetic
+480,Республика Саха (Якутия),Нерюнгри,5G,2023-04-14,gNodeB,Huawei,56.66,124.72,Asia/Yakutsk,synthetic
+481,Республика Саха (Якутия),Нерюнгри,4G,2023-04-27,eNodeB,ZTE,56.66,124.72,Asia/Yakutsk,synthetic
+482,Республика Саха (Якутия),Якутск,4G,2015-02-22,eNodeB,Ericsson,62.03,129.73,Asia/Yakutsk,synthetic
+483,Республика Саха (Якутия),Якутск,4G,2024-02-19,eNodeB,ZTE,62.03,129.73,Asia/Yakutsk,synthetic
+484,Республика Саха (Якутия),Якутск,4G,2024-10-08,eNodeB,Nokia,62.03,129.73,Asia/Yakutsk,synthetic
+485,Республика Саха (Якутия),Якутск,4G,2020-10-13,eNodeB,Huawei,62.03,129.73,Asia/Yakutsk,synthetic
+486,Республика Саха (Якутия),Якутск,4G,2024-04-17,eNodeB,Huawei,62.03,129.73,Asia/Yakutsk,synthetic
+487,Республика Саха (Якутия),Мирный,4G,2024-01-19,eNodeB,Nokia,62.54,113.96,Asia/Yakutsk,synthetic
+488,Республика Саха (Якутия),Якутск,4G,2014-12-01,eNodeB,Nokia,62.03,129.73,Asia/Yakutsk,synthetic
+489,Республика Саха (Якутия),Якутск,4G,2017-09-10,eNodeB,Huawei,62.03,129.73,Asia/Yakutsk,synthetic
+490,Республика Саха (Якутия),Якутск,4G,2015-08-30,eNodeB,Nokia,62.03,129.73,Asia/Yakutsk,synthetic
+491,Республика Саха (Якутия),Якутск,4G,2016-08-20,eNodeB,ZTE,62.03,129.73,Asia/Yakutsk,synthetic
+492,Республика Саха (Якутия),Якутск,5G,2021-01-06,gNodeB,Ericsson,62.03,129.73,Asia/Yakutsk,synthetic
+493,Республика Саха (Якутия),Якутск,4G,2018-12-22,eNodeB,Ericsson,62.03,129.73,Asia/Yakutsk,synthetic
+494,Республика Саха (Якутия),Мирный,4G,2020-03-31,eNodeB,Huawei,62.54,113.96,Asia/Yakutsk,synthetic
+495,Республика Саха (Якутия),Якутск,4G,2024-04-19,eNodeB,ZTE,62.03,129.73,Asia/Yakutsk,synthetic
+496,Республика Саха (Якутия),Якутск,4G,2023-09-09,eNodeB,Ericsson,62.03,129.73,Asia/Yakutsk,synthetic
+497,Республика Саха (Якутия),Якутск,4G,2024-11-15,eNodeB,ZTE,62.03,129.73,Asia/Yakutsk,synthetic
+498,Республика Саха (Якутия),Мирный,4G,2023-05-12,eNodeB,Ericsson,62.54,113.96,Asia/Yakutsk,synthetic
+499,Республика Саха (Якутия),Якутск,5G,2020-04-16,gNodeB,Nokia,62.03,129.73,Asia/Yakutsk,synthetic
+500,Республика Саха (Якутия),Мирный,4G,2021-05-24,eNodeB,Ericsson,62.54,113.96,Asia/Yakutsk,synthetic
