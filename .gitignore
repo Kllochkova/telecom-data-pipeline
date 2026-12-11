@@ -33,6 +33,9 @@ simple_auth_manager_passwords.json.generated
 # Jupyter Notebook
 .ipynb_checkpoints/
 
+# Generated daily files (recreate with: python src/main.py)
+data/daily/
+
 # Testing and cache
 .pytest_cache/
 .mypy_cache/
