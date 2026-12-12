@@ -85,6 +85,9 @@ python src/load_raw.py --init
 - `p3_` - ошибки при очистке данных.
 
 Проверки качества выполняются до перехода в silver.
+Скрипт `src/data_quality.py` проверяет KPI и записывает нарушения
+с префиксом `dq_`; существующая очистка `raw_to_silver.py`
+дополняет контроль технических ошибок с префиксом `p3_`.
 Записи из quarantine в silver не попадают.
 
 ## 5. Слой silver
@@ -142,6 +145,7 @@ python src/load_raw.py --init
 python src/load_raw.py --reference
 python src/raw_to_silver.py --reference
 python src/load_raw.py --all
+python src/data_quality.py --all
 python src/raw_to_silver.py --all
 ```
 
@@ -163,12 +167,14 @@ python src/raw_to_silver.py --all
 from airflow.providers.postgres.hooks.postgres import PostgresHook
 
 import load_raw
+import data_quality
 import raw_to_silver
 
 conn = PostgresHook(postgres_conn_id="telecom_postgres").get_conn()
 
 load_raw.load_day(conn, "2025-01-05")
+data_quality.check_day(conn, "2025-01-05")
 raw_to_silver.build_day(conn, "2025-01-05")
 ```
 
-Порядок задач: загрузка в raw, проверки качества, загрузка в silver.
+Порядок задач: загрузка в raw → `data_quality.py` → `raw_to_silver.py`.
