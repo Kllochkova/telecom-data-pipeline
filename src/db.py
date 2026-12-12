@@ -102,7 +102,7 @@ def frame_to_rows(df, columns):
     ]
 
 
-# Вставка строк пачками
+# Вставка строк с поддержкой psycopg2 и psycopg3
 def insert_rows(cur, table, columns, rows, suffix=""):
 
     if not rows:
@@ -110,15 +110,14 @@ def insert_rows(cur, table, columns, rows, suffix=""):
 
     names = ", ".join(f'"{c}"' for c in columns)
 
-    sql = f"INSERT INTO {table} ({names}) VALUES %s {suffix}"
+    placeholders = ", ".join(["%s"] * len(columns))
 
-    try:
-        from psycopg2.extras import execute_values
-        execute_values(cur, sql, rows, page_size=1000)
+    sql = (
+        f"INSERT INTO {table} ({names}) "
+        f"VALUES ({placeholders}) {suffix}"
+    )
 
-    except ImportError:
-        placeholders = ", ".join(["%s"] * len(columns))
-        cur.executemany(sql.replace("%s", f"({placeholders})", 1), rows)
+    cur.executemany(sql, rows)
 
 
 # Вставка с обновлением существующих строк.
