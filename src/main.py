@@ -9,7 +9,8 @@ scripts = [
     "generate_infrastructure.py",
     "generate_kpi.py",
     "generate_events.py",
-    "split_daily.py"
+    "split_daily.py",
+    "inject_errors.py"
 ]
 
 for script in scripts:
