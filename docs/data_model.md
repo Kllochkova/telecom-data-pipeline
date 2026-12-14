@@ -218,24 +218,75 @@ python src/raw_to_silver.py --all
 
 ## 8. Запуск из Airflow
 
-Функции принимают подключение к базе,
-поэтому их можно вызвать из DAG:
+Оркестрация обработки данных реализована в файле:
 
-```python
-from airflow.providers.postgres.hooks.postgres import PostgresHook
+`dags/telecom_pipeline.py`
 
-import load_raw
-import data_quality
-import raw_to_silver
+**Идентификатор DAG:** `telecom_pipeline`.
 
-conn = PostgresHook(postgres_conn_id="telecom_postgres").get_conn()
+### Последовательность задач
 
-load_raw.load_day(conn, "2025-01-05")
-data_quality.check_day(conn, "2025-01-05")
-raw_to_silver.build_day(conn, "2025-01-05")
+```mermaid
+flowchart TD
+    A[check_source_files] --> B[load_raw_data]
+    B --> C[check_data_quality]
+    C --> D[build_silver]
+    D --> E[save_dq_report]
+    C --> Q[quarantine.records]
+    D --> Q
+    E --> R[Ежедневный CSV-отчёт]
 ```
 
-Порядок задач: загрузка в raw → `data_quality.py` → `raw_to_silver.py`.
+| Задача | Назначение |
+|---|---|
+| `check_source_files` | Проверка даты и наличия ежедневных файлов |
+| `load_raw_data` | Загрузка KPI и Events в Raw |
+| `check_data_quality` | Проверка качества KPI и регистрация нарушений |
+| `build_silver` | Очистка, нормализация, дедупликация и загрузка Silver |
+| `save_dq_report` | Сохранение ежедневного CSV-отчёта |
+
+### Параметры запуска
+
+| Параметр | Назначение |
+|---|---|
+| `load_date` | Дата обработки. При backfill определяется автоматически |
+| `postgres_conn_id` | Подключение к PostgreSQL |
+
+Для получения подключения используется `PostgresHook`.
+
+Каждая задача, работающая с PostgreSQL, самостоятельно
+открывает и закрывает подключение к базе данных.
+
+Дата загрузки и результаты DQ-проверок передаются
+между задачами через XCom.
+
+### Настройки выполнения
+
+| Параметр | Значение |
+|---|---|
+| Расписание | `0 0 * * *` |
+| Часовой пояс | UTC |
+| Исторический период | 01.01.2025–31.01.2025 |
+| Автоматический catchup | `False` |
+| Максимальное количество активных запусков | `max_active_runs=1` |
+| Количество повторных попыток | `retries=2` |
+| Интервал между повторными попытками | `retry_delay=1 minute` |
+
+### Отчётность
+
+Ежедневные отчёты автоматически сохраняются в:
+
+`reports/daily/dq_YYYY-MM-DD.csv`
+
+Сводный месячный отчёт формируется отдельно:
+
+`reports/data_quality_report.csv`
+
+Подробные команды запуска и проверки результатов приведены
+в [инструкции по настройке проекта](setup.md).
+
+Интеграция Gold в основной DAG предусмотрена
+следующим этапом разработки.
 
 ## 9. Слой gold
 

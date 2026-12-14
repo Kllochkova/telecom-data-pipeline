@@ -38,6 +38,7 @@ data/daily/
 
 # Generated Data Quality reports
 reports/data_quality_report.csv
+reports/daily/
 
 # Testing and cache
 .pytest_cache/
