@@ -36,6 +36,9 @@ simple_auth_manager_passwords.json.generated
 # Generated daily files (recreate with: python src/main.py)
 data/daily/
 
+# Generated Data Quality reports
+reports/data_quality_report.csv
+
 # Testing and cache
 .pytest_cache/
 .mypy_cache/

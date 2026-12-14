@@ -183,39 +183,26 @@ SELECT
 - Database: `telecom_db`
 - User: `telecom_user`
 
-## 7. Создание схем хранилища
+## 7. Схемы хранилища
 
-Открыть файл:
+В проекте используется многослойная архитектура хранения:
 
-`sql/01_create_schemas.sql`
-
-Выполнить его содержимое в базе `telecom_db`
-под пользователем `telecom_user`.
-
-```sql
-CREATE SCHEMA IF NOT EXISTS raw AUTHORIZATION telecom_user;
-CREATE SCHEMA IF NOT EXISTS silver AUTHORIZATION telecom_user;
-CREATE SCHEMA IF NOT EXISTS gold AUTHORIZATION telecom_user;
-```
-
-Проверить результат:
-
-```sql
-SELECT
-    schema_name,
-    schema_owner
-FROM information_schema.schemata
-WHERE schema_name IN ('raw', 'silver', 'gold')
-ORDER BY schema_name;
-```
-
-Ожидаемый результат:
-
-| schema_name | schema_owner |
+| Схема | Назначение |
 |---|---|
-| gold | telecom_user |
-| raw | telecom_user |
-| silver | telecom_user |
+| raw | Хранение исходных данных |
+| silver | Очищенные и нормализованные данные |
+| gold | Аналитические витрины |
+| quarantine | Некорректные записи и причины ошибок |
+
+Создание схем, таблиц и представлений выполняется
+автоматически после настройки виртуального окружения,
+установки зависимостей и настройки подключения к PostgreSQL.
+
+SQL-скрипты находятся в директории `sql/`.
+
+Подробное описание структуры хранилища:
+
+[Модель хранения данных](data_model.md)
 
 ## 8. Создание виртуального окружения Python
 
@@ -284,8 +271,99 @@ pip check
 3.4.0
 No broken requirements found.
 ```
+## 10. Инициализация хранилища и подготовка данных
 
-## 10. Запуск Airflow
+### Настройка подключения к PostgreSQL
+
+Создать файл `.env` на основе шаблона:
+
+```bash
+cp .env.example .env
+```
+
+Указать параметры подключения к локальной базе данных:
+
+```env
+PGHOST=localhost
+PGPORT=5432
+PGDATABASE=telecom_db
+PGUSER=telecom_user
+PGPASSWORD=YOUR_PASSWORD
+```
+
+Вместо `YOUR_PASSWORD` указать пароль пользователя PostgreSQL.
+
+Файл `.env` не публикуется в GitHub.
+
+### Инициализация хранилища
+
+```bash
+python src/load_raw.py --init
+```
+
+Команда выполняет SQL-скрипты создания схем,
+таблиц и представлений.
+
+Проверить созданные схемы:
+
+```sql
+SELECT
+    schema_name,
+    schema_owner
+FROM information_schema.schemata
+WHERE schema_name IN ('raw', 'silver', 'gold', 'quarantine')
+ORDER BY schema_name;
+```
+
+### Генерация данных
+
+```bash
+python src/main.py
+```
+
+Выполняется генерация синтетических данных,
+формирование ежедневных выгрузок
+и внедрение тестовых ошибок.
+
+Ежедневные файлы сохраняются в директории `data/daily/`.
+
+### Загрузка справочников
+
+```bash
+python src/load_raw.py --reference &&
+python src/raw_to_silver.py --reference
+```
+
+Загружаются справочник базовых станций,
+исторические погодные данные и производственный календарь.
+
+### Ручной запуск за один день
+
+```bash
+python src/load_raw.py --date 2025-01-05 &&
+python src/data_quality.py --date 2025-01-05 &&
+python src/raw_to_silver.py --date 2025-01-05
+```
+
+### Ручной запуск за весь период
+
+```bash
+python src/load_raw.py --all &&
+python src/data_quality.py --all &&
+python src/raw_to_silver.py --all
+```
+
+Результаты проверок качества KPI сохраняются в файле:
+
+`reports/data_quality_report.csv`
+
+Некорректные записи сохраняются в таблице:
+
+`quarantine.records`
+
+Очищенные данные доступны в таблицах слоя Silver.
+
+## 11. Запуск Airflow
 
 В корневой папке проекта выполнить:
 
@@ -323,7 +401,7 @@ http://localhost:8080
 
 Для остановки Airflow используется Ctrl + C.
 
-## 11. Подключение Airflow к PostgreSQL
+## 12. Подключение Airflow к PostgreSQL
 
 В веб-интерфейсе Airflow открыть:
 
@@ -347,7 +425,7 @@ http://localhost:8080
 > Connection ID должен быть одинаковым у всех
 > участников команды.
 
-## 12. Проверка работоспособности
+## 13. Проверка работоспособности
 
 В разделе Dags найти:
 
@@ -376,7 +454,7 @@ All required schemas exist
 После успешного выполнения тестового DAG
 инфраструктура готова к разработке ETL pipeline.
 
-## 13. Организация работы с Git
+## 14. Организация работы с Git
 
 Перед началом работы необходимо получить
 актуальную версию проекта:
@@ -403,7 +481,7 @@ git push -u origin feature/your-task
 Объединение изменений с main производится
 через Pull Request.
 
-## 14. Безопасность
+## 15. Безопасность
 
 В репозиторий запрещено добавлять:
 
@@ -418,16 +496,23 @@ git push -u origin feature/your-task
 Airflow standalone используется исключительно
 для локальной разработки и демонстрации проекта.
 
-## 15. Чек-лист готовности окружения
+## 16. Чек-лист готовности окружения
 
 - [ ] Репозиторий клонирован.
 - [ ] PostgreSQL установлен и запущен.
 - [ ] Пользователь telecom_user создан.
 - [ ] База telecom_db создана.
 - [ ] Подключение через DBeaver работает.
-- [ ] Схемы raw, silver, gold созданы.
 - [ ] Виртуальное окружение создано.
 - [ ] Зависимости установлены.
+- [ ] Файл .env настроен.
+- [ ] Хранилище инициализировано.
+- [ ] Схемы raw, silver, gold, quarantine созданы.
+- [ ] Синтетические данные сгенерированы.
+- [ ] Ежедневные выгрузки сформированы.
+- [ ] Справочники загружены.
+- [ ] Ручной запуск pipeline выполнен успешно.
+- [ ] DQ-отчёт сформирован.
 - [ ] Airflow запускается.
 - [ ] Connection telecom_postgres создан.
 - [ ] Тестовый DAG завершён успешно.
