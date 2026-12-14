@@ -403,7 +403,25 @@ def build_day(conn, day):
         if cells.empty:
             raise RuntimeError("silver.dim_cell is empty, run build_reference first")
 
-        # KPI
+            # Проверяем наличие исходных данных за дату загрузки
+        for table in ("raw.network_kpi", "raw.network_events"):
+            cur.execute(
+                f"SELECT EXISTS (SELECT 1 FROM {table} WHERE load_date = %s)",
+                (day,)
+            )
+
+            if not cur.fetchone()[0]:
+                raise RuntimeError(f"No raw data in {table} for {day}")
+
+            # Удаляем результаты предыдущей обработки даты.
+            # Удаление и последующая загрузка выполняются в одной транзакции.
+        for table in ("silver.network_kpi", "silver.network_events"):
+            cur.execute(
+                f"DELETE FROM {table} WHERE load_date = %s",
+                (day,)
+            )
+
+            # KPI
         raw = read_raw(cur, "raw.network_kpi", day)
 
         df, stats = process(
