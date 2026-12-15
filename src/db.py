@@ -15,7 +15,8 @@ SQL_FILES = [
     "01_create_schemas.sql",
     "02_raw_tables.sql",
     "03_quarantine.sql",
-    "04_silver_tables.sql"
+    "04_silver_tables.sql",
+    "05_gold_tables.sql"
 ]
 
 
