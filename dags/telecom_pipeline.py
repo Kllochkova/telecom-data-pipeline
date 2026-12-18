@@ -47,10 +47,10 @@ def get_connection(conn_id):
             format="date"
         ),
         "postgres_conn_id": Param(
-            "telecom_postgres_test",
+            "telecom_postgres",
             enum=[
-                "telecom_postgres_test",
-                "telecom_postgres"
+                "telecom_postgres",
+                "telecom_postgres_test"
             ]
         ),
     },
@@ -133,6 +133,17 @@ def telecom_pipeline():
             raw_to_silver.build_day(conn, load_date)
 
     @task
+    def build_gold(load_date):
+        import build_gold as gold_module
+
+        conn_id = get_current_context()["params"][
+            "postgres_conn_id"
+        ]
+
+        with closing(get_connection(conn_id)) as conn:
+            return gold_module.build_day(conn, load_date)
+
+    @task
     def save_dq_report(result):
         import pandas as pd
 
@@ -159,9 +170,10 @@ def telecom_pipeline():
     raw = load_raw_data(load_date)
     dq = check_data_quality(load_date)
     silver = build_silver(load_date)
+    gold = build_gold(load_date)
     report = save_dq_report(dq)
 
-    raw >> dq >> silver >> report
+    raw >> dq >> silver >> gold >> report
 
 
 telecom_pipeline()
